@@ -1,0 +1,24 @@
+FileLens includes these components.
+
+Ghostscript 10.08.1, Copyright Artifex Software, Inc., licensed under
+the GNU Affero General Public License version 3. The unmodified
+Windows console program and library run as a separate process.
+See Ghostscript/COPYING.txt for the license and the corresponding
+source archive at the installer download location, or retrieve it at
+https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.xz
+
+ImageMagick 7.1.2-37. See ImageMagick/LICENSE.txt and NOTICE.txt for
+its license and bundled library notices.
+https://github.com/ImageMagick/ImageMagick/releases/tag/7.1.2-37
+
+Portions of this software are copyright (c) 2025 The FreeType Project
+(www.freetype.org). All rights reserved. See Licenses/FreeType.txt.
+The font renderer also includes Brotli. See Licenses/Brotli.txt.
+
+The SVG renderer includes resvg 0.47.0 and its Rust dependencies.
+See the license files in Licenses/Rust.
+
+The renderer folders contain app-local Microsoft Visual C++ 14
+redistributable runtime files. Copyright Microsoft Corporation.
+
+The Photoshop decoder includes zlib 1.3.1. See Licenses/zlib.txt.
